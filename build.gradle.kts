@@ -37,7 +37,7 @@ java {
 dependencies {
     implementation("com.alibaba:fastjson:2.0.66")
     implementation("org.apache.httpcomponents.client5:httpclient5:5.6.6")
-    implementation("com.deepl.api:deepl-java:2.0.1")
+    implementation("com.deepl.api:deepl-java:2.1.0")
     implementation("com.alibaba:dashscope-sdk-java:3.0.1")
     testImplementation(libs.junit)
 

@@ -37,8 +37,8 @@ java {
 dependencies {
     implementation("com.alibaba:fastjson:2.0.66")
     implementation("org.apache.httpcomponents.client5:httpclient5:5.7")
-    implementation("com.deepl.api:deepl-java:2.0.1")
-    implementation("com.alibaba:dashscope-sdk-java:3.0.1")
+    implementation("com.alibaba:dashscope-sdk-java:3.0.2")
+    implementation("com.deepl.api:deepl-java:2.1.0")
     testImplementation(libs.junit)
 
     // IntelliJ Platform Gradle Plugin Dependencies Extension - read more: https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugin-dependencies-extension.html
